@@ -1,10 +1,4 @@
-# Hi, I'm Lino Viana 👋
-
-Engineering student at **INSA Lyon** and **Head of Information Systems at ETIC INSA Technologies**.
-
-I enjoy building reliable software systems, with a strong interest in **backend engineering**, **infrastructure**, **automation**, and **AI-assisted workflows**. I like projects that combine technical depth with real-world usefulness, from internal tools and production systems to scientific simulation and advanced personal projects.
-
-Beyond software engineering, I'm also deeply curious about **physics**, **nuclear engineering**, and emerging technologies. Some of my personal projects include **nuclear reactor simulations** and **game mods**, with some creations reaching **120,000+ subscribers on Steam**.
+Computer science student at **INSA Lyon** and **Head of Information Systems at ETIC INSA Technologies**, the school's Junior-Enterprise. I design and run internal tools used in production, with a focus on backend, infrastructure and AI agents. On the side: nuclear reactor simulation and RimWorld mods, including a compatibility patch with **130,000+ all-time subscribers** on Steam.
 
 📍 France · Paris & Lyon
 
@@ -30,32 +24,63 @@ Beyond software engineering, I'm also deeply curious about **physics**, **nuclea
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-437291?style=flat&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![XML](https://img.shields.io/badge/XML-005FAD?style=flat&logo=xml&logoColor=white)
+
+### Backend
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white)
+![Alembic](https://img.shields.io/badge/Alembic-6BA81E?style=flat&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white)
+
+### Frontend
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat&logo=reactquery&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=flat&logo=shadcnui&logoColor=white)
+
+### Data & scientific computing
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white)
 
 ### Infrastructure & DevOps
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white)
+![Dokploy](https://img.shields.io/badge/Dokploy-000000?style=flat&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
 ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat&logo=traefikproxy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![OVH](https://img.shields.io/badge/OVH-123F6D?style=flat&logoColor=white)
+![OVH](https://img.shields.io/badge/OVH-123F6D?style=flat&logo=ovh&logoColor=white)
+![S3 storage](https://img.shields.io/badge/S3_storage-569A31?style=flat&logoColor=white)
 ![Uptime Kuma](https://img.shields.io/badge/Uptime_Kuma-5CDD8B?style=flat&logo=uptimekuma&logoColor=black)
 
-### Backend & Data
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+### AI & automation
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claudecode&logoColor=white)
+![Anthropic API](https://img.shields.io/badge/Anthropic_API-191919?style=flat&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white)
-
-### AI & Automation
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat&logo=hubspot&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat&logo=slack&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat&logoColor=white)
+![Google Drive](https://img.shields.io/badge/Google_Drive-4285F4?style=flat&logo=googledrive&logoColor=white)
 
 ---
 
@@ -68,22 +93,4 @@ A project around **nuclear reactor kinetics and simulation**, reflecting my inte
 A technical/personal project connected to my interest in **nuclear engineering**, simulation, and complex systems.
 
 ### [Music-Rankings](https://github.com/linovna/Music-Rankings)
-A lighter project showing experimentation around **data, structure, and tooling**.
-
-### [VPE – Smarter Enemy Psycasters](https://github.com/linovna/VPE-Smarter-Enemy-Psycasters)
-A public modding project illustrating long-term interest in **game systems**, balancing, and technical creativity.
-
----
-
-## A few things about me
-
-- I like understanding **how systems work under the hood**
-- I’m especially interested in projects with **real constraints**: production, automation, reliability, maintainability
-- I enjoy learning across disciplines, especially **software**, **physics**, **AI**, and **engineering**
-- I care about making tools that are both **useful** and **well-designed**
-
----
-
-## Contact
-
-If you want, you can also find me on LinkedIn.
+A web app that ranks the songs of a playlist through **head-to-head duels**. Import a playlist from Deezer, then keep picking the track you prefer out of two: each answer updates an **Elo rating**, and the playlist sorts itself from favourite to least favourite.
