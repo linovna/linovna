@@ -1,4 +1,4 @@
-Computer science student at **INSA Lyon** and **Head of Information Systems at ETIC INSA Technologies**, the school's Junior-Enterprise. I design and run internal tools used in production, with a focus on backend, infrastructure and AI agents. On the side: nuclear reactor simulation and RimWorld mods, including a compatibility patch with **130,000+ all-time subscribers** on Steam.
+Computer science student at **INSA Lyon** and **Head of Information Systems at ETIC INSA Technologies**, the school's Junior-Enterprise. I design and run internal tools (ETIC Members, ETIC Docs, Cairn), with a focus on backend, infrastructure and AI agents. On the side: nuclear reactor simulations, RimWorld mods, a music ranking app, a Game of Life simulator and a Plague Inc.-style game.
 
 📍 France · Paris & Lyon
 
