@@ -7,8 +7,8 @@ Computer science student at **INSA Lyon** and **Head of Information Systems at E
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=linovna&show_icons=true&theme=github_dark&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=linovna&layout=compact&theme=github_dark&hide_border=true" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=linovna&theme=github_dark" width="347" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=linovna&theme=github_dark" width="347" />
 </p>
 
 ## Tech stack
